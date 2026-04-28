@@ -1,0 +1,8 @@
+import java.time.LocalDate;
+
+public class A {
+	void a() {
+		  LocalDate d = LocalDate.now();
+		  System.out.println(d);
+	}
+}
